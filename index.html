@@ -1,67 +1,185 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohit Singhvi & Co. | Chartered Accountants, Surat</title>
+<meta name="description" content="Mohit Singhvi & Co., Chartered Accountants, Jash Market, Ring Road, Surat. GST, Income Tax, TDS, Audit and Accounting.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
 <style>
-:root{--y:#F5B800;--yl:#FFF6D6;--c:#2B2B2B;--cd:#1E1E1E;--g:#6B6B6B}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;color:var(--c);background:#fff;line-height:1.6}
-.s{font-family:'Helvetica Neue',Arial,sans-serif}
-.w{max-width:1100px;margin:auto;padding:0 22px}
-header{background:var(--cd);color:#fff;position:sticky;top:0;z-index:9}
-header .w{display:flex;justify-content:space-between;align-items:center;height:68px}
-.logo{font-size:20px;letter-spacing:.5px}.logo b{color:var(--y)}
-.logo small{display:block;font-size:11px;letter-spacing:3px;color:#bbb}
-nav a{color:#ddd;text-decoration:none;margin-left:24px;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--cd) 0%,#3a3a3a 100%);color:#fff;padding:90px 0 80px;border-bottom:6px solid var(--y)}
-.tag{display:inline-block;border:1px solid var(--y);color:var(--y);padding:4px 12px;font-size:12px;letter-spacing:2px;margin-bottom:20px}
-.hero h1{font-size:46px;line-height:1.15;font-weight:normal;max-width:720px}
-.hero h1 em{color:var(--y);font-style:normal}
-.hero p{color:#ccc;margin-top:18px;max-width:560px;font-size:17px}
-.btn{display:inline-block;margin-top:30px;background:var(--y);color:var(--cd);padding:13px 26px;text-decoration:none;font-weight:bold;font-size:14px}
-section{padding:80px 0}
-h2{font-size:32px;font-weight:normal;margin-bottom:8px}
-.bar{width:60px;height:4px;background:var(--y);margin-bottom:36px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{border:1px solid #e6e6e6;padding:28px;border-top:4px solid var(--y);background:#fff}
-.card .n{font-size:13px;color:var(--y);font-weight:bold;letter-spacing:2px}
-.card h3{font-size:20px;font-weight:normal;margin:8px 0}
-.card p{font-size:14px;color:var(--g)}
-.about{background:var(--yl)}
-.ab{display:grid;grid-template-columns:320px 1fr;gap:50px;align-items:center}
-.ab img{width:100%;border-radius:4px;box-shadow:12px 12px 0 var(--y)}
-.ab p{margin-bottom:14px;font-size:15px}
-.facts{display:flex;gap:30px;margin-top:20px;flex-wrap:wrap}
-.facts div b{display:block;font-size:22px;color:var(--cd)}.facts div{font-size:13px;color:var(--g)}
-.ct{background:var(--cd);color:#fff}
-.ctg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.ctg div{border-left:3px solid var(--y);padding-left:18px}
-.ctg small{color:var(--y);letter-spacing:2px;font-size:12px}.ctg p{font-size:17px;margin-top:6px}
-footer{background:#141414;color:#888;font-size:12px;padding:22px 0;text-align:center}
-@media(max-width:760px){nav{display:none}.hero{padding:60px 0}.hero h1{font-size:32px}.grid,.ctg{grid-template-columns:1fr}.ab{grid-template-columns:1fr}.ab img{max-width:260px}section{padding:56px 0}}
+:root{--y:#F5B800;--yd:#D99E00;--yl:#FFF7DB;--c:#262626;--cd:#1A1A1A;--g:#6B6B6B;--l:#F4F4F2}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;color:var(--c);background:#fff;line-height:1.6;overflow-x:hidden}
+a{color:inherit}.w{max-width:1140px;margin:auto;padding:0 24px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.5px;color:var(--cd)}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);transition:box-shadow .3s}
+header.sh{box-shadow:0 2px 14px rgba(0,0,0,.08)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mk{width:38px;height:38px;border-radius:10px;background:var(--cd);color:var(--y);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:600;font-size:17px}
+.logo b{display:block;font-size:16px;color:var(--cd)}.logo small{display:block;font-size:10px;letter-spacing:2.5px;color:var(--g)}
+nav a{text-decoration:none;margin-left:26px;font-size:14px;font-weight:500;color:var(--c)}nav a:hover{color:var(--yd)}
+.btn{display:inline-block;background:var(--cd);color:#fff!important;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .2s,background .2s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);background:#000}
+.btn.o{background:#fff;color:var(--cd)!important;border:1.5px solid #ddd}
+nav .btn{padding:9px 18px;font-size:14px;margin-left:26px}
+/* hero */
+.hero{text-align:center;padding:90px 0 70px;position:relative}
+.hero h1{font-size:64px;line-height:1.1;max-width:860px;margin:0 auto}
+.hl{position:relative;white-space:nowrap;z-index:0}
+.hl svg{position:absolute;left:-4%;bottom:-6px;width:108%;height:.55em;z-index:-1}
+.hl svg path{stroke:var(--y);stroke-width:16;fill:none;stroke-linecap:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 1.2s .4s ease forwards}
+.ul svg{position:absolute;left:0;bottom:-12px;width:100%;height:14px}
+.ul svg path{stroke:var(--y);stroke-width:4;fill:none;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1s 1.2s ease forwards}
+.ul{position:relative;display:inline-block}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero p{font-size:19px;color:var(--g);max-width:600px;margin:26px auto 34px}
+.hand{font-family:Caveat,cursive;font-size:24px;color:var(--yd);display:block;margin-top:18px}
+/* apps grid */
+.apps{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;max-width:900px;margin:50px auto 0}
+.app{text-decoration:none;text-align:center;transition:transform .25s}
+.app:hover{transform:translateY(-6px)}
+.ic{width:76px;height:76px;border-radius:20px;margin:0 auto 10px;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.ic svg{width:38px;height:38px}
+.app span{font-size:14px;font-weight:500}
+.i1{background:#F5B800}.i2{background:#262626}.i3{background:#FFE08A}.i4{background:#E8833A}.i5{background:#4A4A4A}.i6{background:#C98B2B}
+/* sections */
+section{padding:90px 0}.alt{background:var(--l)}
+.sh2{text-align:center;margin-bottom:50px}.sh2 h2{font-size:42px}.sh2 p{color:var(--g);margin-top:12px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:14px;padding:30px;border:1px solid #eee;transition:box-shadow .3s,transform .3s}
+.card:hover{box-shadow:0 14px 30px rgba(0,0,0,.08);transform:translateY(-4px)}
+.card h3{font-size:19px;margin:14px 0 8px}.card p{font-size:14.5px;color:var(--g)}
+.card .ic{width:52px;height:52px;border-radius:14px;margin:0}.card .ic svg{width:26px;height:26px}
+/* counters */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stats b{font-family:Fraunces,serif;font-size:52px;color:var(--cd);display:block}
+.stats>div>span{color:var(--g);font-size:15px}
+/* calendar */
+.cal{max-width:760px;margin:auto;background:#fff;border-radius:16px;border:1px solid #eee;overflow:hidden}
+.ch{background:var(--cd);color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+.ch b{font-size:17px}.ch small{color:var(--y)}
+.row{display:flex;align-items:center;gap:18px;padding:16px 24px;border-bottom:1px solid #f0f0f0}
+.dt{min-width:62px;text-align:center;background:var(--yl);border-radius:10px;padding:6px 0}
+.dt b{display:block;font-size:22px;line-height:1.1}.dt small{font-size:11px;letter-spacing:1px;color:var(--g)}
+.row .t{flex:1}.row .t b{font-size:15px}.row .t div{font-size:13px;color:var(--g)}
+.tag{font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;background:#eee}
+.tag.s{background:var(--y);color:var(--cd)}
+.note{font-size:12px;color:var(--g);padding:14px 24px}
+/* about */
+.ab{display:grid;grid-template-columns:360px 1fr;gap:60px;align-items:center}
+.ab img{width:100%;border-radius:18px;box-shadow:16px 16px 0 var(--y)}
+.ab h2{font-size:40px}.ab p{margin-top:14px;color:#444}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{background:#fff;border:1px solid #e5e5e5;padding:7px 14px;border-radius:30px;font-size:13px}
+/* contact */
+.ctw{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info div{margin-bottom:22px}.info small{font-size:12px;letter-spacing:2px;color:var(--yd);font-weight:600}
+.info p{font-size:17px}.info a{text-decoration:none}
+form{background:#fff;border-radius:16px;padding:30px;border:1px solid #eee}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #e3e3e3;border-radius:8px;font:inherit;font-size:15px;margin-bottom:14px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--y)}
+footer{background:var(--cd);color:#aaa;padding:34px 0;font-size:13px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media(max-width:820px){nav a:not(.btn){display:none}.hero{padding:60px 0 50px}.hero h1{font-size:40px}.hl{white-space:normal}
+.apps{grid-template-columns:repeat(3,1fr);gap:20px}.cards,.stats,.ctw{grid-template-columns:1fr}.ab{grid-template-columns:1fr}.ab img{max-width:280px}
+section{padding:64px 0}.sh2 h2{font-size:32px}.stats b{font-size:42px}.row{padding:14px 16px;gap:12px}}
 </style></head><body>
-<header><div class="w"><div class="logo">Mohit Singhvi <b>&amp;</b> Co.<small class="s">CHARTERED ACCOUNTANTS</small></div>
-<nav class="s"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
-<div class="hero"><div class="w"><div class="tag s">SURAT · GUJARAT</div>
-<h1>GST, Income Tax and Audit services for <em>Surat businesses</em></h1>
-<p class="s">A Chartered Accountant firm at Jash Market, Ring Road, working with traders, manufacturers and professionals.</p>
-<a class="btn s" href="#contact">Office details</a></div></div>
-<section id="services"><div class="w"><h2>Services</h2><div class="bar"></div><div class="grid s">
-<div class="card"><div class="n">01</div><h3>GST</h3><p>Registration, GSTR-1, GSTR-3B, IFF, annual returns GSTR-9 / 9C, notices and reconciliation.</p></div>
-<div class="card"><div class="n">02</div><h3>Income Tax</h3><p>ITR filing for individuals, firms and companies, advance tax and replies to notices.</p></div>
-<div class="card"><div class="n">03</div><h3>TDS</h3><p>Quarterly TDS returns, Form 16 / 16A and default corrections.</p></div>
-<div class="card"><div class="n">04</div><h3>Audit</h3><p>Tax audit and statutory audit for firms, LLPs and companies.</p></div>
-<div class="card"><div class="n">05</div><h3>Accounting</h3><p>Bookkeeping, finalisation of accounts and balance sheets.</p></div>
-<div class="card"><div class="n">06</div><h3>Textile trade</h3><p>Compliance support for saree and textile traders of Surat.</p></div>
+<header id="hd"><div class="w"><a class="logo" href="#"><div class="mk">MS</div><div><b>Mohit Singhvi &amp; Co.</b><small>CHARTERED ACCOUNTANTS</small></div></a>
+<nav><a href="#services">Services</a><a href="#calendar">Due dates</a><a href="#about">About</a><a class="btn" href="#contact">Enquiry</a></nav></div></header>
+
+<div class="hero"><div class="w">
+<h1 class="rv">Your GST, tax and audit work, <span class="hl">handled with care<svg viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M4 18 C 60 8, 140 26, 296 12"/></svg></span> in <span class="ul">Surat<svg viewBox="0 0 200 14" preserveAspectRatio="none"><path d="M3 9 Q 50 2 100 8 T 197 6"/></svg></span></h1>
+<p class="rv d1">A Chartered Accountant firm at Jash Market, Ring Road, working with traders, manufacturers and professionals.</p>
+<div class="rv d2"><a class="btn" href="#contact">Send an enquiry</a> &nbsp; <a class="btn o" href="#calendar">See due dates</a>
+<span class="hand">↓ Mon to Sat, 10 AM to 7:30 PM</span></div>
+<div class="apps">
+<a class="app rv" href="#services"><div class="ic i1"><svg viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><span>GST</span></a>
+<a class="app rv d1" href="#services"><div class="ic i2"><svg viewBox="0 0 24 24" fill="none" stroke="#F5B800" stroke-width="2"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span>Income Tax</span></a>
+<a class="app rv d2" href="#services"><div class="ic i3"><svg viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span>TDS</span></a>
+<a class="app rv d3" href="#services"><div class="ic i4"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><span>Audit</span></a>
+<a class="app rv d1" href="#services"><div class="ic i5"><svg viewBox="0 0 24 24" fill="none" stroke="#F5B800" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div><span>Accounting</span></a>
+<a class="app rv d2" href="#services"><div class="ic i6"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 7l8-4 8 4-8 4z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/></svg></div><span>Textile trade</span></a>
+</div></div></div>
+
+<section class="alt" id="services"><div class="w">
+<div class="sh2 rv"><h2>What we <span class="ul">work on<svg viewBox="0 0 200 14" preserveAspectRatio="none"><path d="M3 9 Q 50 2 100 8 T 197 6"/></svg></span></h2><p>Compliance work for businesses and individuals.</p></div>
+<div class="cards">
+<div class="card rv"><div class="ic i1"><svg viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>GST</h3><p>Registration, GSTR-1, IFF, GSTR-3B, annual returns GSTR-9 / 9C, reconciliation and notices.</p></div>
+<div class="card rv d1"><div class="ic i2"><svg viewBox="0 0 24 24" fill="none" stroke="#F5B800" stroke-width="2"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Income Tax</h3><p>ITR filing for individuals, firms and companies, advance tax and replies to notices.</p></div>
+<div class="card rv d2"><div class="ic i3"><svg viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>TDS</h3><p>Monthly payments, quarterly returns, Form 16 / 16A and default corrections.</p></div>
+<div class="card rv"><div class="ic i4"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><h3>Audit</h3><p>Tax audit and statutory audit for proprietors, firms, LLPs and companies.</p></div>
+<div class="card rv d1"><div class="ic i5"><svg viewBox="0 0 24 24" fill="none" stroke="#F5B800" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div><h3>Accounting</h3><p>Bookkeeping, finalisation of accounts and balance sheets.</p></div>
+<div class="card rv d2"><div class="ic i6"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 7l8-4 8 4-8 4z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/></svg></div><h3>Textile trade</h3><p>Compliance support for saree and textile traders of Surat.</p></div>
 </div></div></section>
-<section class="about" id="about"><div class="w ab"><img src="mohit.jpg" alt="CA Mohit Singhvi">
-<div><h2>CA Mohit Singhvi</h2><div class="bar"></div>
+
+<section><div class="w"><div class="stats">
+<div class="rv"><b class="cnt" data-to="2016">0</b><span>Chartered Accountant since</span></div>
+<div class="rv d1"><b><span id="yrs" class="cnt">0</span>+</b><span>Years in practice</span></div>
+<div class="rv d2"><b>147827W</b><span>ICAI Firm Registration No.</span></div>
+</div></div></section>
+
+<section class="alt" id="calendar"><div class="w">
+<div class="sh2 rv"><h2>Upcoming <span class="hl">due dates<svg viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M4 18 C 60 8, 140 26, 296 12"/></svg></span></h2><p>Updates by itself every day.</p></div>
+<div class="cal rv"><div class="ch"><b>Tax calendar</b><small id="today"></small></div><div id="list"></div>
+<div class="note">Normal due dates as per law. Government may extend any date; please check official notifications.</div></div>
+</div></section>
+
+<section id="about"><div class="w ab">
+<img class="rv" src="mohit.jpg" alt="CA Mohit Singhvi">
+<div class="rv d1"><span class="hand" style="margin:0">Hello, I'm</span><h2>CA Mohit Singhvi</h2>
 <p>Chartered Accountant (ICAI, 2016), Membership No. 175489. B.Com from VNSGU. Earlier with Citi as Assistant Manager, and later partner in a CA firm in Surat.</p>
 <p>Since 2025, he runs Mohit Singhvi &amp; Co. as a proprietorship firm, with a focus on GST, income tax, TDS and audit work.</p>
-<div class="facts s"><div><b>2016</b>Chartered Accountant</div><div><b>147827W</b>Firm Reg. No. (ICAI)</div><div><b>Surat</b>Jash Market, Ring Road</div></div><p style="margin-top:22px;font-size:14px"><a style="color:#2B2B2B" href="https://www.linkedin.com/in/mohitsinghvi03">LinkedIn profile</a></p></div></div></section>
-<section class="ct" id="contact"><div class="w"><h2>Office</h2><div class="bar"></div><div class="ctg s">
-<div><small>ADDRESS</small><p>1001-1002 Jash Market,<br>Near Reshamwala Market, Ring Road,<br>Surat 395002, Gujarat</p></div>
-<div><small>PHONE</small><p><a style="color:#fff;text-decoration:none" href="tel:+918511807645">85118 07645</a></p><small style="display:block;margin-top:14px">EMAIL</small><p style="font-size:15px;word-break:break-all"><a style="color:#fff;text-decoration:none" href="mailto:camohitsinghvi03@gmail.com">camohitsinghvi03@gmail.com</a></p></div>
-<div><small>HOURS</small><p>Mon to Sat<br>10:00 AM to 7:30 PM</p></div>
+<div class="chips"><span>FRN 147827W</span><span>GST</span><span>Income Tax</span><span>TDS</span><span>Audit</span></div>
+<p style="margin-top:20px"><a href="https://www.linkedin.com/in/mohitsinghvi03" style="font-weight:600">LinkedIn profile →</a></p></div>
+</div></section>
+
+<section class="alt" id="contact"><div class="w">
+<div class="sh2 rv"><h2>Get in <span class="ul">touch<svg viewBox="0 0 200 14" preserveAspectRatio="none"><path d="M3 9 Q 50 2 100 8 T 197 6"/></svg></span></h2></div>
+<div class="ctw">
+<div class="info rv">
+<div><small>OFFICE</small><p>1001-1002 Jash Market,<br>Near Reshamwala Market, Ring Road,<br>Surat 395002, Gujarat</p></div>
+<div><small>PHONE</small><p><a href="tel:+918511807645">85118 07645</a></p></div>
+<div><small>EMAIL</small><p><a href="mailto:camohitsinghvi03@gmail.com">camohitsinghvi03@gmail.com</a></p></div>
+<div><small>HOURS</small><p>Mon to Sat, 10:00 AM to 7:30 PM</p></div></div>
+<form class="rv d1" action="https://formsubmit.co/camohitsinghvi03@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Website enquiry - Mohit Singhvi & Co.">
+<input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none">
+<input name="name" placeholder="Your name" required>
+<input name="phone" type="tel" placeholder="Mobile number" required>
+<select name="service"><option>GST</option><option>Income Tax</option><option>TDS</option><option>Audit</option><option>Accounting</option><option>Other</option></select>
+<textarea name="message" rows="4" placeholder="Your query"></textarea>
+<button class="btn" type="submit" style="width:100%">Send enquiry</button></form>
 </div></div></section>
-<footer class="s">© 2026 Mohit Singhvi &amp; Co., Chartered Accountants, Surat · FRN 147827W</footer>
-</body></html>
+
+<footer><div class="w"><span>© <span id="yr"></span> Mohit Singhvi &amp; Co., Chartered Accountants, Surat · FRN 147827W</span><span>Jash Market, Ring Road, Surat</span></div></footer>
+
+<script>
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('sh',scrollY>10));
+const now=new Date();document.getElementById('yr').textContent=now.getFullYear();
+document.getElementById('yrs').dataset.to=now.getFullYear()-2016;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.cnt').forEach(run);io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+function run(el){const to=+el.dataset.to,t0=performance.now(),d=1400;(function f(t){const p=Math.min((t-t0)/d,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+// due dates
+const M=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+function prevMonth(y,m){return new Date(y,m-1,1).toLocaleString('en-IN',{month:'short',year:'numeric'})}
+function items(y){const a=[];for(let m=0;m<12;m++){const pm=prevMonth(y,m);
+a.push([new Date(y,m,m==3?30:7),'TDS / TCS payment','For '+pm,'TDS']);
+a.push([new Date(y,m,11),'GSTR-1 (monthly)','For '+pm,'GST']);
+a.push([new Date(y,m,20),'GSTR-3B (monthly)','For '+pm,'GST']);
+if([1,2,4,5,7,8,10,11].includes(m))a.push([new Date(y,m,13),'IFF (QRMP, optional)','For '+pm,'GST']);
+if([0,3,6,9].includes(m)){a.push([new Date(y,m,13),'GSTR-1 (QRMP quarterly)','For quarter ending '+pm,'GST']);a.push([new Date(y,m,22),'GSTR-3B (QRMP quarterly)','Gujarat taxpayers, quarter ending '+pm,'GST'])}}
+a.push([new Date(y,4,31),'TDS return Q4','Jan to Mar quarter','TDS']);a.push([new Date(y,6,31),'TDS return Q1','Apr to Jun quarter','TDS']);
+a.push([new Date(y,9,31),'TDS return Q2','Jul to Sep quarter','TDS']);a.push([new Date(y,0,31),'TDS return Q3','Oct to Dec quarter','TDS']);
+[[5,'15%'],[8,'45%'],[11,'75%'],[2,'100%']].forEach(([m,p])=>a.push([new Date(y,m,15),'Advance tax','Up to '+p+' of tax','Income Tax']));
+a.push([new Date(y,6,31),'ITR filing','Salaried and other non-business cases','Income Tax']);a.push([new Date(y,7,31),'ITR filing','Business / profession, non-audit','Income Tax']);a.push([new Date(y,11,31),'Belated / revised ITR','Previous year return','Income Tax']);a.push([new Date(y,8,30),'Tax audit report','Audit cases','Income Tax']);
+a.push([new Date(y,9,31),'ITR filing','Audit cases','Income Tax']);a.push([new Date(y,11,31),'GSTR-9 / 9C','Annual return, previous FY','GST']);
+return a}
+const t=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+document.getElementById('today').textContent='Today: '+t.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const up=[...items(t.getFullYear()),...items(t.getFullYear()+1)].filter(x=>x[0]>=t).sort((a,b)=>a[0]-b[0]).slice(0,7);
+document.getElementById('list').innerHTML=up.map(([d,n,s,c])=>{const dl=Math.round((d-t)/864e5);
+return `<div class="row"><div class="dt"><b>${d.getDate()}</b><small>${M[d.getMonth()]}</small></div><div class="t"><b>${n}</b><div>${s}</div></div><span class="tag ${dl<=7?'s':''}">${dl==0?'Today':dl==1?'Tomorrow':dl+' days'}</span></div>`}).join('');
+</script></body></html>
